@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyline Properties | Find Your Dream Home</title>
+<meta name="description" content="Skyline Properties - Premium real estate consultancy across Delhi NCR, Gurgaon, Noida, Pune, Bengaluru and Jaipur. Buy, sell, rent and invest with confidence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Loader ===== -->
+<div class="page-loader" id="pageLoader"><div class="loader-ring"></div></div>
+
+<!-- ===== Sticky Navigation ===== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 11 12 3l9 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 20v-6h5v6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">Skyline<span class="brand-accent">Properties</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#properties" class="nav-link">Properties</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn btn-gold btn-sm" id="navVisitBtn">Book Site Visit</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop" alt="Modern luxury apartment building">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="container hero-inner" data-reveal>
+    <span class="eyebrow eyebrow-light">India's Trusted Property Partner</span>
+    <h1 class="hero-title">Find Your <span class="text-gold">Perfect Home</span></h1>
+    <p class="hero-sub">Premium residential &amp; commercial properties across Delhi NCR, Gurgaon, Noida, Pune, Bengaluru and Jaipur — backed by 10+ years of trust.</p>
+    <div class="hero-btns">
+      <a href="#properties" class="btn btn-gold btn-lg">View Properties</a>
+      <button class="btn btn-outline-light btn-lg" id="heroVisitBtn">Book Site Visit</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong data-count="10">0</strong><span>+ Years Experience</span></div>
+      <div class="hero-stat"><strong data-count="500">0</strong><span>+ Happy Clients</span></div>
+      <div class="hero-stat"><strong data-count="200">0</strong><span>+ Properties Sold</span></div>
+    </div>
+  </div>
+  <div class="hero-search" data-reveal>
+    <div class="search-field">
+      <label>City</label>
+      <select id="searchCity">
+        <option value="">All Cities</option>
+        <option>Delhi</option>
+        <option>Gurgaon</option>
+        <option>Noida</option>
+        <option>Jaipur</option>
+        <option>Pune</option>
+        <option>Bengaluru</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label>Property Type</label>
+      <select id="searchType">
+        <option value="">Any Type</option>
+        <option>2BHK</option>
+        <option>3BHK</option>
+        <option>4BHK</option>
+        <option>Commercial</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label>Budget</label>
+      <select id="searchBudget">
+        <option value="">Any Budget</option>
+        <option>Under ₹50 Lakh</option>
+        <option>₹50L - ₹1 Cr</option>
+        <option>₹1 Cr - ₹2 Cr</option>
+        <option>Above ₹2 Cr</option>
+      </select>
+    </div>
+    <button class="btn btn-navy" id="searchBtn">Search Properties</button>
+  </div>
+</section>
+
+<!-- ===== Featured Properties ===== -->
+<section class="section" id="properties">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Handpicked For You</span>
+      <h2>Featured <span class="text-gold-dark">Properties</span></h2>
+      <p class="section-sub">Verified listings across India's fastest-growing real estate markets.</p>
+    </div>
+
+    <div class="properties-grid" data-reveal>
+
+      <div class="property-card">
+        <div class="property-media">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop" alt="Skyline Heights apartment in Gurgaon">
+          <span class="property-tag">Ready to Move</span>
+          <span class="property-price">₹1.85 Cr</span>
+        </div>
+        <div class="property-body">
+          <h3>Skyline Heights</h3>
+          <p class="property-loc">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            Sector 84, Gurgaon
+          </p>
+          <div class="property-specs">
+            <span>3BHK</span><span>•</span><span>1,650 sq.ft</span>
+          </div>
+          <button class="btn btn-outline-navy btn-block" data-property="Skyline Heights, Sector 84, Gurgaon">View Details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-media">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=800&auto=format&fit=crop" alt="Green Valley Residency in Noida">
+          <span class="property-tag">Under Construction</span>
+          <span class="property-price">₹95 Lakh</span>
+        </div>
+        <div class="property-body">
+          <h3>Green Valley Residency</h3>
+          <p class="property-loc">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            Sector 150, Noida
+          </p>
+          <div class="property-specs">
+            <span>2BHK</span><span>•</span><span>1,120 sq.ft</span>
+          </div>
+          <button class="btn btn-outline-navy btn-block" data-property="Green Valley Residency, Sector 150, Noida">View Details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-media">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" alt="Royal Palm Villas in Jaipur">
+          <span class="property-tag">Ready to Move</span>
+          <span class="property-price">₹2.4 Cr</span>
+        </div>
+        <div class="property-body">
+          <h3>Royal Palm Villas</h3>
+          <p class="property-loc">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            Vaishali Nagar, Jaipur
+          </p>
+          <div class="property-specs">
+            <span>4BHK</span><span>•</span><span>2,800 sq.ft</span>
+          </div>
+          <button class="btn btn-outline-navy btn-block" data-property="Royal Palm Villas, Vaishali Nagar, Jaipur">View Details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-media">
+          <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=800&auto=format&fit=crop" alt="Riverfront Residences in Pune">
+          <span class="property-tag">New Launch</span>
+          <span class="property-price">₹1.15 Cr</span>
+        </div>
+        <div class="property-body">
+          <h3>Riverfront Residences</h3>
+          <p class="property-loc">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            Kharadi, Pune
+          </p>
+          <div class="property-specs">
+            <span>3BHK</span><span>•</span><span>1,480 sq.ft</span>
+          </div>
+          <button class="btn btn-outline-navy btn-block" data-property="Riverfront Residences, Kharadi, Pune">View Details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-media">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=800&auto=format&fit=crop" alt="Tech Park Towers in Bengaluru">
+          <span class="property-tag">Ready to Move</span>
+          <span class="property-price">₹1.6 Cr</span>
+        </div>
+        <div class="property-body">
+          <h3>Tech Park Towers</h3>
+          <p class="property-loc">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            Whitefield, Bengaluru
+          </p>
+          <div class="property-specs">
+            <span>3BHK</span><span>•</span><span>1,590 sq.ft</span>
+          </div>
+          <button class="btn btn-outline-navy btn-block" data-property="Tech Park Towers, Whitefield, Bengaluru">View Details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-media">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop" alt="Capital Square in Delhi">
+          <span class="property-tag">Under Construction</span>
+          <span class="property-price">₹78 Lakh</span>
+        </div>
+        <div class="property-body">
+          <h3>Capital Square</h3>
+          <p class="property-loc">
+            <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            Dwarka, Delhi
+          </p>
+          <div class="property-specs">
+            <span>2BHK</span><span>•</span><span>980 sq.ft</span>
+          </div>
+          <button class="btn btn-outline-navy btn-block" data-property="Capital Square, Dwarka, Delhi">View Details</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why Choose Us ===== -->
+<section class="section section-navy" id="why">
+  <div class="container">
+    <div class="section-head light" data-reveal>
+      <span class="eyebrow eyebrow-light">Our Promise</span>
+      <h2>Why Choose <span class="text-gold">Skyline Properties</span></h2>
+    </div>
+
+    <div class="why-grid" data-reveal>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="30" height="30"><path d="M12 3 4 6.5v5C4 16.7 7.4 21 12 22c4.6-1 8-5.3 8-10.5v-5L12 3Z" stroke="#C9A24B" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="#C9A24B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Trusted Company</h3>
+        <p>A decade-long reputation built on transparency, ethics and genuine client relationships.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="30" height="30"><path d="M5 13l4 4L19 7" stroke="#C9A24B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Verified Properties</h3>
+        <p>Every listing is legally vetted and site-verified before it reaches our clients.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="30" height="30"><rect x="3" y="6" width="18" height="13" rx="2" stroke="#C9A24B" stroke-width="1.6"/><path d="M3 10h18M7 14h4" stroke="#C9A24B" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Home Loan Support</h3>
+        <p>Dedicated assistance with loan approvals through our partner banks and NBFCs.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="30" height="30"><path d="M6 3h9l3 3v15H6V3Z" stroke="#C9A24B" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 9h6M9 13h6M9 17h3" stroke="#C9A24B" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Legal Assistance</h3>
+        <p>In-house legal experts to handle documentation, registration and due diligence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">What We Offer</span>
+      <h2>Our <span class="text-gold-dark">Services</span></h2>
+      <p class="section-sub">End-to-end real estate solutions under one trusted roof.</p>
+    </div>
+
+    <div class="services-grid" data-reveal>
+      <div class="service-card">
+        <div class="service-num">01</div>
+        <h3>Buy Property</h3>
+        <p>Curated residential and commercial listings matched to your budget and lifestyle needs.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-num">02</div>
+        <h3>Sell Property</h3>
+        <p>Maximise your property's value with our market expertise and wide buyer network.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-num">03</div>
+        <h3>Rent Property</h3>
+        <p>Find verified rental homes and apartments with zero brokerage disputes.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-num">04</div>
+        <h3>Commercial Property</h3>
+        <p>Office spaces, retail units and warehouses in prime business districts.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-num">05</div>
+        <h3>Investment Consulting</h3>
+        <p>Data-backed guidance to help you invest in India's highest-growth micro-markets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="section section-grey" id="about">
+  <div class="container about-grid">
+    <div class="about-media" data-reveal>
+      <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800&auto=format&fit=crop" alt="Skyline Properties office team">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=600&auto=format&fit=crop" alt="Modern residential complex" class="about-media-small">
+    </div>
+    <div class="about-content" data-reveal>
+      <span class="eyebrow">About Skyline Properties</span>
+      <h2>A Decade of Building <span class="text-gold-dark">Trust &amp; Homes</span></h2>
+      <p>Since 2014, Skyline Properties has helped thousands of families and investors find the right property across India's top cities. From first-time home buyers to seasoned investors, our team combines local market knowledge with honest advice.</p>
+      <p>We believe real estate decisions should be made with clarity, not pressure — which is why every property we list is verified, and every client gets a dedicated relationship manager.</p>
+      <div class="about-stats">
+        <div class="about-stat">
+          <strong data-count="10">0</strong>
+          <span>+ Years Experience</span>
+        </div>
+        <div class="about-stat">
+          <strong data-count="500">0</strong>
+          <span>+ Happy Clients</span>
+        </div>
+        <div class="about-stat">
+          <strong data-count="200">0</strong>
+          <span>+ Properties Sold</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Client Stories</span>
+      <h2>What Our <span class="text-gold-dark">Clients Say</span></h2>
+    </div>
+
+    <div class="testimonials-grid" data-reveal>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Skyline made our first home purchase completely stress-free. Every document was explained clearly and their loan team got us a great rate."</p>
+        <div class="reviewer"><span class="reviewer-avatar">AK</span><div><strong>Amit Kapoor</strong><span>Gurgaon</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Sold my Noida flat within three weeks at a great price. Their valuation and marketing were spot on. Highly professional team."</p>
+        <div class="reviewer"><span class="reviewer-avatar">SN</span><div><strong>Sunita Nair</strong><span>Noida</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"As an NRI investor, I needed someone trustworthy on the ground. Skyline handled everything from site visits to registration remotely."</p>
+        <div class="reviewer"><span class="reviewer-avatar">RD</span><div><strong>Rakesh Desai</strong><span>Pune</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Found the perfect rental apartment in Bengaluru within days. No hidden charges, no brokerage drama, exactly as promised."</p>
+        <div class="reviewer"><span class="reviewer-avatar">PM</span><div><strong>Priya Menon</strong><span>Bengaluru</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Their commercial property team helped us lease office space in record time, with lease terms that actually favoured us."</p>
+        <div class="reviewer"><span class="reviewer-avatar">VS</span><div><strong>Vivek Sharma</strong><span>Delhi</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"We bought a villa in Jaipur as an investment. Skyline's market insights on appreciation potential were incredibly accurate."</p>
+        <div class="reviewer"><span class="reviewer-avatar">NG</span><div><strong>Neha Gupta</strong><span>Jaipur</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="section section-grey" id="contact">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Visit Our <span class="text-gold-dark">Office</span></h2>
+      <p class="section-sub">Speak to a property consultant or drop by our office during working hours.</p>
+    </div>
+
+    <div class="contact-grid" data-reveal>
+      <div class="contact-info">
+        <a href="tel:+911140012345" class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1v3.4c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="#0B1E3D" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <div><strong>Call Us</strong><span>+91 11 4001 2345</span></div>
+        </a>
+        <a href="https://wa.me/919871234567?text=Hi%20Skyline%20Properties%2C%20I%27d%20like%20to%20know%20more%20about%20your%20listings." target="_blank" class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M17.6 6.3A8 8 0 0 0 4.3 15.8L3 21l5.4-1.3A8 8 0 1 0 17.6 6.3Z" stroke="#0B1E3D" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <div><strong>WhatsApp</strong><span>+91 98712 34567</span></div>
+        </a>
+        <a href="mailto:hello@skylineproperties.in" class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#0B1E3D" stroke-width="1.6"/><path d="m3 7 9 6 9-6" stroke="#0B1E3D" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <div><strong>Email</strong><span>hello@skylineproperties.in</span></div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Skyline+Properties+Connaught+Place+New+Delhi" target="_blank" class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="#0B1E3D" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.3" stroke="#0B1E3D" stroke-width="1.6"/></svg></div>
+          <div><strong>Office Address</strong><span>4th Floor, Skyline Tower, Connaught Place, New Delhi 110001</span></div>
+        </a>
+        <div class="contact-item contact-hours">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><circle cx="12" cy="12" r="9" stroke="#0B1E3D" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="#0B1E3D" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <div><strong>Office Hours</strong><span>Mon – Sat: 10:00 AM – 7:00 PM<br>Sunday: By Appointment Only</span></div>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps?q=Connaught%20Place%2C%20New%20Delhi&output=embed"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Skyline Properties Office Location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-icon brand-icon-footer">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 11 12 3l9 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 20v-6h5v6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text">Skyline<span class="brand-accent">Properties</span></span>
+      </a>
+      <p>Find Your Dream Home. Premium real estate consultancy trusted across India's top cities since 2014.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h2.6L16 10h-3V7a1 1 0 0 1 1-1h2V3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://wa.me/919871234567" target="_blank" aria-label="WhatsApp" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M17.6 6.3A8 8 0 0 0 4.3 15.8L3 21l5.4-1.3A8 8 0 1 0 17.6 6.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#properties">Properties</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Services</h4>
+      <a href="#services">Buy Property</a>
+      <a href="#services">Sell Property</a>
+      <a href="#services">Rent Property</a>
+      <a href="#services">Investment Consulting</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <a href="tel:+911140012345">+91 11 4001 2345</a>
+      <a href="mailto:hello@skylineproperties.in">hello@skylineproperties.in</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Skyline+Properties+Connaught+Place+New+Delhi" target="_blank">Connaught Place, New Delhi</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Skyline Properties. All rights reserved. | RERA Registered</p>
+  </div>
+</footer>
+
+<!-- ===== Floating Buttons ===== -->
+<a href="https://wa.me/919871234567?text=Hi%20Skyline%20Properties%2C%20I%27d%20like%20to%20enquire%20about%20a%20property." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" width="26" height="26"><path d="M17.6 6.3A8 8 0 0 0 4.3 15.8L3 21l5.4-1.3A8 8 0 1 0 17.6 6.3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+</a>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+  <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- ===== Book Site Visit Modal ===== -->
+<div class="modal-overlay" id="visitModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3>Book a Site Visit</h3>
+    <p class="modal-sub">Share your details and our consultant will confirm your visit on WhatsApp.</p>
+    <form id="visitForm">
+      <div class="form-row">
+        <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+        <label>Phone Number<input type="tel" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></label>
+      </div>
+      <div class="form-row">
+        <label>Preferred Date<input type="date" name="date" required></label>
+        <label>Preferred Time<input type="time" name="time" required></label>
+      </div>
+      <label>Property of Interest
+        <select name="property" id="modalPropertySelect">
+          <option>Skyline Heights, Sector 84, Gurgaon</option>
+          <option>Green Valley Residency, Sector 150, Noida</option>
+          <option>Royal Palm Villas, Vaishali Nagar, Jaipur</option>
+          <option>Riverfront Residences, Kharadi, Pune</option>
+          <option>Tech Park Towers, Whitefield, Bengaluru</option>
+          <option>Capital Square, Dwarka, Delhi</option>
+          <option>Other / Not Sure Yet</option>
+        </select>
+      </label>
+      <label>Message (optional)<textarea name="message" rows="3" placeholder="Any specific requirement?"></textarea></label>
+      <button type="submit" class="btn btn-gold btn-block">Confirm via WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
